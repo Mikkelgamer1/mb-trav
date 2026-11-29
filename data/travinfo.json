@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-11-28T13:00:14.486Z",
+ "opdateret": "2026-11-29T13:25:00.327Z",
  "traener": {
   "foedt": 1993,
   "hjemmebane": "Spar Nord Arena Aalborg",
@@ -9,12 +9,12 @@
  "traenerStatistik": [
   {
    "aar": 2026,
-   "starter": 258,
-   "sejre": 38,
+   "starter": 259,
+   "sejre": 39,
    "toer": 36,
    "treer": 33,
    "procent": 15,
-   "praemier": 970982
+   "praemier": 985982
   },
   {
    "aar": 2025,
@@ -614,13 +614,25 @@
    "far": "Bold Eagle (FR)",
    "mor": "Lobell Countess (DE)",
    "egetOpdraet": false,
-   "starter": 34,
-   "placeringer": "9-6-4",
-   "praemier": 842049,
+   "starter": 35,
+   "placeringer": "10-6-4",
+   "praemier": 857049,
    "rekord": "14,8l 10,0ak *12,2am"
   }
  ],
  "resultater": [
+  {
+   "id": "838452-660298",
+   "dato": "2026-11-28",
+   "bane": "Ål",
+   "loeb": 3,
+   "hestId": 660298,
+   "hest": "Yin Yang (DE)",
+   "placering": "1",
+   "tid": "14,3a",
+   "distance": 2140,
+   "praemie": 15000
+  },
   {
    "id": "838419-657977",
    "dato": "2026-11-25",
@@ -3875,14 +3887,6 @@
   }
  ],
  "kommende": [
-  {
-   "dato": "2026-11-28",
-   "bane": "Ål",
-   "loeb": 3,
-   "hestId": 660298,
-   "hest": "Yin Yang (DE)",
-   "kusk": "Kasper K. Andersen"
-  },
   {
    "dato": "2026-11-30",
    "bane": "Sk",
