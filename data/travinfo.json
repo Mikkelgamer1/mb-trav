@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-11-29T13:25:00.327Z",
+ "opdateret": "2026-11-30T15:28:52.997Z",
  "traener": {
   "foedt": 1993,
   "hjemmebane": "Spar Nord Arena Aalborg",
@@ -3902,6 +3902,22 @@
    "hestId": 651924,
    "hest": "Kiki Sotto",
    "kusk": "Marie S. Andersen"
+  },
+  {
+   "dato": "2026-12-04",
+   "bane": "Od",
+   "loeb": 2,
+   "hestId": 657068,
+   "hest": "Made By D C",
+   "kusk": "Jeppe Juel"
+  },
+  {
+   "dato": "2026-12-04",
+   "bane": "Od",
+   "loeb": 5,
+   "hestId": 654027,
+   "hest": "Leipzig",
+   "kusk": "Jeppe Juel"
   }
  ]
 }
