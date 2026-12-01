@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-11-30T15:28:52.997Z",
+ "opdateret": "2026-12-01T22:40:28.264Z",
  "traener": {
   "foedt": 1993,
   "hjemmebane": "Spar Nord Arena Aalborg",
@@ -9,12 +9,12 @@
  "traenerStatistik": [
   {
    "aar": 2026,
-   "starter": 259,
+   "starter": 261,
    "sejre": 39,
-   "toer": 36,
+   "toer": 38,
    "treer": 33,
    "procent": 15,
-   "praemier": 985982
+   "praemier": 995982
   },
   {
    "aar": 2025,
@@ -278,9 +278,9 @@
    "far": "Executive Caviar (SE)",
    "mor": "Unique Sisa",
    "egetOpdraet": false,
-   "starter": 31,
-   "placeringer": "5-4-5",
-   "praemier": 133624,
+   "starter": 32,
+   "placeringer": "5-5-5",
+   "praemier": 138624,
    "rekord": "*19,9k 15,8m 13,9ak 14,0am"
   },
   {
@@ -390,10 +390,10 @@
    "far": "Lavec Kronos (IT)",
    "mor": "Dancing Alone",
    "egetOpdraet": false,
-   "starter": 0,
-   "placeringer": "0-0-0",
-   "praemier": 0,
-   "rekord": ""
+   "starter": 1,
+   "placeringer": "0-1-0",
+   "praemier": 5000,
+   "rekord": "20,4m"
   },
   {
    "id": 657054,
@@ -621,6 +621,30 @@
   }
  ],
  "resultater": [
+  {
+   "id": "838461-651924",
+   "dato": "2026-11-30",
+   "bane": "Sk",
+   "loeb": 7,
+   "hestId": 651924,
+   "hest": "Kiki Sotto",
+   "placering": "2",
+   "tid": "15,8a",
+   "distance": 1600,
+   "praemie": 5000
+  },
+  {
+   "id": "838453-656324",
+   "dato": "2026-11-30",
+   "bane": "Sk",
+   "loeb": 1,
+   "hestId": 656324,
+   "hest": "Make Me Dance",
+   "placering": "2",
+   "tid": "20,4",
+   "distance": 2000,
+   "praemie": 5000
+  },
   {
    "id": "838452-660298",
    "dato": "2026-11-28",
@@ -3888,22 +3912,6 @@
  ],
  "kommende": [
   {
-   "dato": "2026-11-30",
-   "bane": "Sk",
-   "loeb": 1,
-   "hestId": 656324,
-   "hest": "Make Me Dance",
-   "kusk": "Jeppe Juel"
-  },
-  {
-   "dato": "2026-11-30",
-   "bane": "Sk",
-   "loeb": 7,
-   "hestId": 651924,
-   "hest": "Kiki Sotto",
-   "kusk": "Marie S. Andersen"
-  },
-  {
    "dato": "2026-12-04",
    "bane": "Od",
    "loeb": 2,
@@ -3918,6 +3926,94 @@
    "hestId": 654027,
    "hest": "Leipzig",
    "kusk": "Jeppe Juel"
+  },
+  {
+   "dato": "2026-12-05",
+   "bane": "År",
+   "loeb": 2,
+   "hestId": 651960,
+   "hest": "Kalle V",
+   "kusk": "Jeppe Juel"
+  },
+  {
+   "dato": "2026-12-05",
+   "bane": "År",
+   "loeb": 4,
+   "hestId": 654220,
+   "hest": "Logan",
+   "kusk": "Birger Jørgensen"
+  },
+  {
+   "dato": "2026-12-05",
+   "bane": "År",
+   "loeb": 8,
+   "hestId": 640436,
+   "hest": "Elmar Shadow",
+   "kusk": "Marie S. Andersen"
+  },
+  {
+   "dato": "2026-12-06",
+   "bane": "Ch",
+   "loeb": 2,
+   "hestId": 660773,
+   "hest": "Paola Zandbergen (NL)",
+   "kusk": "Jeppe Juel"
+  },
+  {
+   "dato": "2026-12-06",
+   "bane": "Ch",
+   "loeb": 4,
+   "hestId": 657977,
+   "hest": "Red Madonna (SE)",
+   "kusk": "Jeppe Juel"
+  },
+  {
+   "dato": "2026-12-06",
+   "bane": "Ch",
+   "loeb": 5,
+   "hestId": 658038,
+   "hest": "Edz (SE)",
+   "kusk": "Jeppe Juel"
+  },
+  {
+   "dato": "2026-12-06",
+   "bane": "Ch",
+   "loeb": 8,
+   "hestId": 656215,
+   "hest": "Mclaren Sotto",
+   "kusk": "Jeppe Juel"
+  },
+  {
+   "dato": "2026-12-07",
+   "bane": "Ål",
+   "loeb": 1,
+   "hestId": 658832,
+   "hest": "Fairandsquare (SE)",
+   "kusk": "Kasper K. Andersen"
+  },
+  {
+   "dato": "2026-12-07",
+   "bane": "Ål",
+   "loeb": 2,
+   "hestId": 656325,
+   "hest": "Mainz",
+   "kusk": "Kasper K. Andersen"
+  },
+  {
+   "dato": "2026-12-07",
+   "bane": "Ål",
+   "loeb": 9,
+   "hestId": 651924,
+   "hest": "Kiki Sotto",
+   "kusk": "Marie S. Andersen"
+  },
+  {
+   "dato": "2026-12-07",
+   "bane": "Ål",
+   "loeb": 10,
+   "hestId": 630741,
+   "hest": "Albatros",
+   "kusk": "Mads Grønning"
   }
  ]
 }
