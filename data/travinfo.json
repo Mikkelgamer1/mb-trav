@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-04T05:14:34.275Z",
+ "opdateret": "2026-12-05T13:21:49.929Z",
  "traener": {
   "foedt": 1993,
   "hjemmebane": "Spar Nord Arena Aalborg",
@@ -9,12 +9,12 @@
  "traenerStatistik": [
   {
    "aar": 2026,
-   "starter": 261,
-   "sejre": 39,
-   "toer": 38,
+   "starter": 263,
+   "sejre": 40,
+   "toer": 39,
    "treer": 33,
    "procent": 15,
-   "praemier": 995982
+   "praemier": 1010982
   },
   {
    "aar": 2025,
@@ -292,10 +292,10 @@
    "far": "Maharajah (SE)",
    "mor": "Odette Vang",
    "egetOpdraet": true,
-   "starter": 18,
-   "placeringer": "3-2-2",
-   "praemier": 60700,
-   "rekord": "17,8m 14,5ak 16,4am"
+   "starter": 19,
+   "placeringer": "3-3-2",
+   "praemier": 65700,
+   "rekord": "17,8m 14,1ak 16,4am"
   },
   {
    "id": 654220,
@@ -348,10 +348,10 @@
    "far": "Ønas Prince (SE)",
    "mor": "Photo Fantasy U S (US)",
    "egetOpdraet": false,
-   "starter": 5,
-   "placeringer": "1-0-1",
-   "praemier": 11500,
-   "rekord": "*19,3k 17,7m 17,4am"
+   "starter": 6,
+   "placeringer": "2-0-1",
+   "praemier": 21500,
+   "rekord": "*19,3k 17,7m *16,4am"
   },
   {
    "id": 656369,
@@ -621,6 +621,30 @@
   }
  ],
  "resultater": [
+  {
+   "id": "838545-654027",
+   "dato": "2026-12-04",
+   "bane": "Od",
+   "loeb": 5,
+   "hestId": 654027,
+   "hest": "Leipzig",
+   "placering": "2",
+   "tid": "14,1a",
+   "distance": 1640,
+   "praemie": 5000
+  },
+  {
+   "id": "838550-657068",
+   "dato": "2026-12-04",
+   "bane": "Od",
+   "loeb": 2,
+   "hestId": 657068,
+   "hest": "Made By D C",
+   "placering": "1",
+   "tid": "16,4a",
+   "distance": 2140,
+   "praemie": 10000
+  },
   {
    "id": "838461-651924",
    "dato": "2026-11-30",
@@ -3911,22 +3935,6 @@
   }
  ],
  "kommende": [
-  {
-   "dato": "2026-12-04",
-   "bane": "Od",
-   "loeb": 2,
-   "hestId": 657068,
-   "hest": "Made By D C",
-   "kusk": "Jeppe Juel"
-  },
-  {
-   "dato": "2026-12-04",
-   "bane": "Od",
-   "loeb": 5,
-   "hestId": 654027,
-   "hest": "Leipzig",
-   "kusk": "Jeppe Juel"
-  },
   {
    "dato": "2026-12-05",
    "bane": "År",
