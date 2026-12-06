@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-05T13:21:49.929Z",
+ "opdateret": "2026-12-06T13:31:01.212Z",
  "traener": {
   "foedt": 1993,
   "hjemmebane": "Spar Nord Arena Aalborg",
@@ -9,12 +9,12 @@
  "traenerStatistik": [
   {
    "aar": 2026,
-   "starter": 263,
-   "sejre": 40,
-   "toer": 39,
-   "treer": 33,
+   "starter": 269,
+   "sejre": 41,
+   "toer": 40,
+   "treer": 35,
    "procent": 15,
-   "praemier": 1010982
+   "praemier": 1032982
   },
   {
    "aar": 2025,
@@ -152,9 +152,9 @@
    "far": "Fabulous Wood (FR)",
    "mor": "Spirit Of The Day (US)",
    "egetOpdraet": false,
-   "starter": 29,
-   "placeringer": "8-3-3",
-   "praemier": 132143,
+   "starter": 30,
+   "placeringer": "8-3-4",
+   "praemier": 135643,
    "rekord": "15,1m 17,2l 16,7ak *14,1am 15,4al"
   },
   {
@@ -166,9 +166,9 @@
    "far": "The Liquidator (US)",
    "mor": "Right Dream K",
    "egetOpdraet": false,
-   "starter": 122,
-   "placeringer": "12-12-15",
-   "praemier": 240450,
+   "starter": 123,
+   "placeringer": "12-13-15",
+   "praemier": 242950,
    "rekord": "17,0k 15,7m 19,2l 14,2ak 14,9am 16,7al"
   },
   {
@@ -250,9 +250,9 @@
    "far": "Credit Winner (US)",
    "mor": "Search The Dream",
    "egetOpdraet": false,
-   "starter": 26,
-   "placeringer": "4-4-1",
-   "praemier": 78850,
+   "starter": 27,
+   "placeringer": "4-4-2",
+   "praemier": 82350,
    "rekord": "17,1m 16,9ak *15,3am"
   },
   {
@@ -306,7 +306,7 @@
    "far": "Tobin Kronos (IT)",
    "mor": "Venus V",
    "egetOpdraet": false,
-   "starter": 12,
+   "starter": 13,
    "placeringer": "0-2-3",
    "praemier": 21650,
    "rekord": "20,7k 18,6m 17,6ak 16,6am"
@@ -572,9 +572,9 @@
    "far": "Yeovani Boko (NL)",
    "mor": "Zandbergen Zelf (NL)",
    "egetOpdraet": false,
-   "starter": 17,
-   "placeringer": "1-5-3",
-   "praemier": 50484,
+   "starter": 18,
+   "placeringer": "2-5-3",
+   "praemier": 60484,
    "rekord": "17,8m 13,7ak 14,8am"
   },
   {
@@ -600,9 +600,9 @@
    "far": "Orlando Vici (FR)",
    "mor": "Return Ticket (SE)",
    "egetOpdraet": false,
-   "starter": 16,
+   "starter": 17,
    "placeringer": "3-4-5",
-   "praemier": 101818,
+   "praemier": 104318,
    "rekord": "15,6m *14,3am"
   },
   {
@@ -621,6 +621,78 @@
   }
  ],
  "resultater": [
+  {
+   "id": "838573-658038",
+   "dato": "2026-12-06",
+   "bane": "Ch",
+   "loeb": 5,
+   "hestId": 658038,
+   "hest": "Edz (SE)",
+   "placering": "3",
+   "tid": "14,1a",
+   "distance": 2000,
+   "praemie": 3500
+  },
+  {
+   "id": "838569-657977",
+   "dato": "2026-12-06",
+   "bane": "Ch",
+   "loeb": 4,
+   "hestId": 657977,
+   "hest": "Red Madonna (SE)",
+   "placering": "4",
+   "tid": "15,7a",
+   "distance": 2000,
+   "praemie": 2500
+  },
+  {
+   "id": "838567-660773",
+   "dato": "2026-12-06",
+   "bane": "Ch",
+   "loeb": 2,
+   "hestId": 660773,
+   "hest": "Paola Zandbergen (NL)",
+   "placering": "1",
+   "tid": "16,3a",
+   "distance": 2000,
+   "praemie": 10000
+  },
+  {
+   "id": "838561-640436",
+   "dato": "2026-12-05",
+   "bane": "År",
+   "loeb": 8,
+   "hestId": 640436,
+   "hest": "Elmar Shadow",
+   "placering": "2",
+   "tid": "18,1",
+   "distance": 1800,
+   "praemie": 2500
+  },
+  {
+   "id": "838566-654220",
+   "dato": "2026-12-05",
+   "bane": "År",
+   "loeb": 4,
+   "hestId": 654220,
+   "hest": "Logan",
+   "placering": "0",
+   "tid": "17,7a",
+   "distance": 1800,
+   "praemie": 0
+  },
+  {
+   "id": "838571-651960",
+   "dato": "2026-12-05",
+   "bane": "År",
+   "loeb": 2,
+   "hestId": 651960,
+   "hest": "Kalle V",
+   "placering": "3",
+   "tid": "19,0a",
+   "distance": 2300,
+   "praemie": 3500
+  },
   {
    "id": "838545-654027",
    "dato": "2026-12-04",
@@ -3935,54 +4007,6 @@
   }
  ],
  "kommende": [
-  {
-   "dato": "2026-12-05",
-   "bane": "År",
-   "loeb": 2,
-   "hestId": 651960,
-   "hest": "Kalle V",
-   "kusk": "Jeppe Juel"
-  },
-  {
-   "dato": "2026-12-05",
-   "bane": "År",
-   "loeb": 4,
-   "hestId": 654220,
-   "hest": "Logan",
-   "kusk": "Birger Jørgensen"
-  },
-  {
-   "dato": "2026-12-05",
-   "bane": "År",
-   "loeb": 8,
-   "hestId": 640436,
-   "hest": "Elmar Shadow",
-   "kusk": "Marie S. Andersen"
-  },
-  {
-   "dato": "2026-12-06",
-   "bane": "Ch",
-   "loeb": 2,
-   "hestId": 660773,
-   "hest": "Paola Zandbergen (NL)",
-   "kusk": "Jeppe Juel"
-  },
-  {
-   "dato": "2026-12-06",
-   "bane": "Ch",
-   "loeb": 4,
-   "hestId": 657977,
-   "hest": "Red Madonna (SE)",
-   "kusk": "Jeppe Juel"
-  },
-  {
-   "dato": "2026-12-06",
-   "bane": "Ch",
-   "loeb": 5,
-   "hestId": 658038,
-   "hest": "Edz (SE)",
-   "kusk": "Jeppe Juel"
-  },
   {
    "dato": "2026-12-06",
    "bane": "Ch",
