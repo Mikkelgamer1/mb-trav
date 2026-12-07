@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-06T13:31:01.212Z",
+ "opdateret": "2026-12-07T15:23:42.573Z",
  "traener": {
   "foedt": 1993,
   "hjemmebane": "Spar Nord Arena Aalborg",
@@ -9,12 +9,12 @@
  "traenerStatistik": [
   {
    "aar": 2026,
-   "starter": 269,
+   "starter": 270,
    "sejre": 41,
-   "toer": 40,
+   "toer": 41,
    "treer": 35,
    "procent": 15,
-   "praemier": 1032982
+   "praemier": 1037982
   },
   {
    "aar": 2025,
@@ -432,10 +432,10 @@
    "far": "Creatine (US)",
    "mor": "Unique Sisa",
    "egetOpdraet": false,
-   "starter": 2,
-   "placeringer": "1-1-0",
-   "praemier": 15000,
-   "rekord": "18,7m *18,6am"
+   "starter": 3,
+   "placeringer": "1-2-0",
+   "praemier": 20000,
+   "rekord": "18,7m 16,6am"
   },
   {
    "id": 656580,
@@ -621,6 +621,18 @@
   }
  ],
  "resultater": [
+  {
+   "id": "838564-656215",
+   "dato": "2026-12-06",
+   "bane": "Ch",
+   "loeb": 8,
+   "hestId": 656215,
+   "hest": "Mclaren Sotto",
+   "placering": "2",
+   "tid": "16,6a",
+   "distance": 2000,
+   "praemie": 5000
+  },
   {
    "id": "838573-658038",
    "dato": "2026-12-06",
@@ -4007,14 +4019,6 @@
   }
  ],
  "kommende": [
-  {
-   "dato": "2026-12-06",
-   "bane": "Ch",
-   "loeb": 8,
-   "hestId": 656215,
-   "hest": "Mclaren Sotto",
-   "kusk": "Jeppe Juel"
-  },
   {
    "dato": "2026-12-07",
    "bane": "Ål",
