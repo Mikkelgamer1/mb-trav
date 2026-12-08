@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-07T15:23:42.573Z",
+ "opdateret": "2026-12-08T15:30:54.565Z",
  "traener": {
   "foedt": 1993,
   "hjemmebane": "Spar Nord Arena Aalborg",
@@ -9,12 +9,12 @@
  "traenerStatistik": [
   {
    "aar": 2026,
-   "starter": 270,
-   "sejre": 41,
+   "starter": 274,
+   "sejre": 42,
    "toer": 41,
-   "treer": 35,
+   "treer": 36,
    "procent": 15,
-   "praemier": 1037982
+   "praemier": 1044982
   },
   {
    "aar": 2025,
@@ -110,9 +110,9 @@
    "far": "Andover Hall (US)",
    "mor": "Sweet As Candy (SE)",
    "egetOpdraet": false,
-   "starter": 152,
-   "placeringer": "25-26-27",
-   "praemier": 671572,
+   "starter": 153,
+   "placeringer": "26-26-27",
+   "praemier": 675072,
    "rekord": "15,4k *15,0m *15,0l *14,5ak 13,4am 14,5al"
   },
   {
@@ -180,7 +180,7 @@
    "far": "S J's Caviar (US)",
    "mor": "Bianca Am (SE)",
    "egetOpdraet": false,
-   "starter": 3,
+   "starter": 4,
    "placeringer": "1-1-0",
    "praemier": 17000,
    "rekord": "19,9m *18,0am"
@@ -228,20 +228,6 @@
    "rekord": "*15,0m *12,5ak 12,7am 16,6al"
   },
   {
-   "id": 651753,
-   "navn": "Kaiserslautern",
-   "alder": 5,
-   "koen": "Vallak",
-   "foedt": "2021-05-10",
-   "far": "Bar Hopping (US)",
-   "mor": "Celtic",
-   "egetOpdraet": true,
-   "starter": 22,
-   "placeringer": "4-2-3",
-   "praemier": 49400,
-   "rekord": "17,6k 19,3m 16,2ak"
-  },
-  {
    "id": 651960,
    "navn": "Kalle V",
    "alder": 5,
@@ -278,10 +264,10 @@
    "far": "Executive Caviar (SE)",
    "mor": "Unique Sisa",
    "egetOpdraet": false,
-   "starter": 32,
-   "placeringer": "5-5-5",
-   "praemier": 138624,
-   "rekord": "*19,9k 15,8m 13,9ak 14,0am"
+   "starter": 33,
+   "placeringer": "5-5-6",
+   "praemier": 142124,
+   "rekord": "16,0k 15,8m 13,9ak 14,0am"
   },
   {
    "id": 654027,
@@ -376,7 +362,7 @@
    "far": "International Moni (US)",
    "mor": "Odette Vang",
    "egetOpdraet": true,
-   "starter": 9,
+   "starter": 10,
    "placeringer": "2-4-0",
    "praemier": 62000,
    "rekord": "18,7m 15,6ak 15,6am"
@@ -508,20 +494,6 @@
    "rekord": ""
   },
   {
-   "id": 660405,
-   "navn": "Olympiakos",
-   "alder": 1,
-   "koen": "Hingst",
-   "foedt": "2025-06-17",
-   "far": "Broad Bahn (US)",
-   "mor": "Celtic",
-   "egetOpdraet": true,
-   "starter": 0,
-   "placeringer": "0-0-0",
-   "praemier": 0,
-   "rekord": ""
-  },
-  {
    "id": 660736,
    "navn": "Onetimeonly T T",
    "alder": 1,
@@ -621,6 +593,54 @@
   }
  ],
  "resultater": [
+  {
+   "id": "838568-630741",
+   "dato": "2026-12-07",
+   "bane": "Ål",
+   "loeb": 10,
+   "hestId": 630741,
+   "hest": "Albatros",
+   "placering": "1",
+   "tid": "19,4",
+   "distance": 2160,
+   "praemie": 3500
+  },
+  {
+   "id": "838565-651924",
+   "dato": "2026-12-07",
+   "bane": "Ål",
+   "loeb": 9,
+   "hestId": 651924,
+   "hest": "Kiki Sotto",
+   "placering": "3",
+   "tid": "16,0",
+   "distance": 1620,
+   "praemie": 3500
+  },
+  {
+   "id": "838582-656325",
+   "dato": "2026-12-07",
+   "bane": "Ål",
+   "loeb": 2,
+   "hestId": 656325,
+   "hest": "Mainz",
+   "placering": "d",
+   "tid": "ga",
+   "distance": 2140,
+   "praemie": 0
+  },
+  {
+   "id": "838581-658832",
+   "dato": "2026-12-07",
+   "bane": "Ål",
+   "loeb": 1,
+   "hestId": 658832,
+   "hest": "Fairandsquare (SE)",
+   "placering": "0",
+   "tid": "18,3a",
+   "distance": 2140,
+   "praemie": 0
+  },
   {
    "id": "838564-656215",
    "dato": "2026-12-06",
@@ -4020,36 +4040,28 @@
  ],
  "kommende": [
   {
-   "dato": "2026-12-07",
-   "bane": "Ål",
+   "dato": "2026-12-10",
+   "bane": "Åb",
+   "loeb": 7,
+   "hestId": 662115,
+   "hest": "Muzan Kibutsuji (SE)",
+   "kusk": "Jeppe Juel"
+  },
+  {
+   "dato": "2026-12-12",
+   "bane": "Od",
    "loeb": 1,
-   "hestId": 658832,
-   "hest": "Fairandsquare (SE)",
-   "kusk": "Kasper K. Andersen"
-  },
-  {
-   "dato": "2026-12-07",
-   "bane": "Ål",
-   "loeb": 2,
-   "hestId": 656325,
-   "hest": "Mainz",
-   "kusk": "Kasper K. Andersen"
-  },
-  {
-   "dato": "2026-12-07",
-   "bane": "Ål",
-   "loeb": 9,
-   "hestId": 651924,
-   "hest": "Kiki Sotto",
+   "hestId": 630741,
+   "hest": "Albatros",
    "kusk": "Marie S. Andersen"
   },
   {
-   "dato": "2026-12-07",
-   "bane": "Ål",
-   "loeb": 10,
-   "hestId": 630741,
-   "hest": "Albatros",
-   "kusk": "Mads Grønning"
+   "dato": "2026-12-12",
+   "bane": "Od",
+   "loeb": 1,
+   "hestId": 658824,
+   "hest": "Mauro Di Quattro (SE)",
+   "kusk": "Freja Steffensen"
   }
  ]
 }
