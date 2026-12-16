@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-14T20:54:56.792Z",
+ "opdateret": "2026-12-16T00:23:26.753Z",
  "traener": {
   "foedt": 1993,
   "hjemmebane": "Spar Nord Arena Aalborg",
@@ -473,20 +473,6 @@
    "foedt": "2024-05-16",
    "far": "Offshore Dream (FR)",
    "mor": "Diva Sisa",
-   "egetOpdraet": false,
-   "starter": 0,
-   "placeringer": "0-0-0",
-   "praemier": 0,
-   "rekord": ""
-  },
-  {
-   "id": 660186,
-   "navn": "Odin Halbak",
-   "alder": 1,
-   "koen": "Vallak",
-   "foedt": "2025-04-12",
-   "far": "Googoo Gaagaa (US)",
-   "mor": "G M Fairytale (NO)",
    "egetOpdraet": false,
    "starter": 0,
    "placeringer": "0-0-0",
@@ -4089,6 +4075,46 @@
    "loeb": 3,
    "hestId": 654220,
    "hest": "Logan",
+   "kusk": "Jeppe Juel"
+  },
+  {
+   "dato": "2026-12-19",
+   "bane": "År",
+   "loeb": 2,
+   "hestId": 657068,
+   "hest": "Made By D C",
+   "kusk": "Jeppe Juel"
+  },
+  {
+   "dato": "2026-12-19",
+   "bane": "År",
+   "loeb": 8,
+   "hestId": 640436,
+   "hest": "Elmar Shadow",
+   "kusk": "Emily Lindhardt"
+  },
+  {
+   "dato": "2026-12-19",
+   "bane": "År",
+   "loeb": 8,
+   "hestId": 658824,
+   "hest": "Mauro Di Quattro (SE)",
+   "kusk": "Freja Steffensen"
+  },
+  {
+   "dato": "2026-12-20",
+   "bane": "Ch",
+   "loeb": 1,
+   "hestId": 656215,
+   "hest": "Mclaren Sotto",
+   "kusk": "Jeppe Juel"
+  },
+  {
+   "dato": "2026-12-20",
+   "bane": "Ch",
+   "loeb": 3,
+   "hestId": 660298,
+   "hest": "Yin Yang (DE)",
    "kusk": "Jeppe Juel"
   }
  ]
