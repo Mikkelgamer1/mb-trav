@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-16T00:23:26.753Z",
+ "opdateret": "2026-12-17T10:58:29.386Z",
  "traener": {
   "foedt": 1993,
   "hjemmebane": "Spar Nord Arena Aalborg",
@@ -832,18 +832,6 @@
    "praemie": 1027
   },
   {
-   "id": "838394-630741",
-   "dato": "2026-11-23",
-   "bane": "Sk",
-   "loeb": 7,
-   "hestId": 630741,
-   "hest": "Albatros",
-   "placering": "2",
-   "tid": "18,1",
-   "distance": 2000,
-   "praemie": 2500
-  },
-  {
    "id": "838394-658824",
    "dato": "2026-11-23",
    "bane": "Sk",
@@ -854,6 +842,18 @@
    "tid": "19,0",
    "distance": 2000,
    "praemie": 0
+  },
+  {
+   "id": "838394-630741",
+   "dato": "2026-11-23",
+   "bane": "Sk",
+   "loeb": 7,
+   "hestId": 630741,
+   "hest": "Albatros",
+   "placering": "2",
+   "tid": "18,1",
+   "distance": 2000,
+   "praemie": 2500
   },
   {
    "id": "838399-654220",
@@ -1000,18 +1000,6 @@
    "praemie": 0
   },
   {
-   "id": "838213-649072",
-   "dato": "2026-11-11",
-   "bane": "Ål",
-   "loeb": 6,
-   "hestId": 649072,
-   "hest": "Inter",
-   "placering": "0",
-   "tid": "15,9a",
-   "distance": 2140,
-   "praemie": 0
-  },
-  {
    "id": "838213-651924",
    "dato": "2026-11-11",
    "bane": "Ål",
@@ -1022,6 +1010,18 @@
    "tid": "15,6a",
    "distance": 2140,
    "praemie": 2500
+  },
+  {
+   "id": "838213-649072",
+   "dato": "2026-11-11",
+   "bane": "Ål",
+   "loeb": 6,
+   "hestId": 649072,
+   "hest": "Inter",
+   "placering": "0",
+   "tid": "15,9a",
+   "distance": 2140,
+   "praemie": 0
   },
   {
    "id": "838183-656325",
@@ -1096,18 +1096,6 @@
    "praemie": 2000
   },
   {
-   "id": "838079-654682",
-   "dato": "2026-11-02",
-   "bane": "Ål",
-   "loeb": 2,
-   "hestId": 654682,
-   "hest": "Lord Hans",
-   "placering": "0",
-   "tid": "16,0a",
-   "distance": 2640,
-   "praemie": 0
-  },
-  {
    "id": "838079-658038",
    "dato": "2026-11-02",
    "bane": "Ål",
@@ -1118,6 +1106,18 @@
    "tid": "15,4a",
    "distance": 2640,
    "praemie": 5000
+  },
+  {
+   "id": "838079-654682",
+   "dato": "2026-11-02",
+   "bane": "Ål",
+   "loeb": 2,
+   "hestId": 654682,
+   "hest": "Lord Hans",
+   "placering": "0",
+   "tid": "16,0a",
+   "distance": 2640,
+   "praemie": 0
   },
   {
    "id": "838167-662115",
@@ -1168,18 +1168,6 @@
    "praemie": 1027
   },
   {
-   "id": "837986-630741",
-   "dato": "2026-10-24",
-   "bane": "Ål",
-   "loeb": 3,
-   "hestId": 630741,
-   "hest": "Albatros",
-   "placering": "5",
-   "tid": "20,3",
-   "distance": 2140,
-   "praemie": 500
-  },
-  {
    "id": "837986-658824",
    "dato": "2026-10-24",
    "bane": "Ål",
@@ -1190,6 +1178,18 @@
    "tid": "20,8",
    "distance": 2140,
    "praemie": 0
+  },
+  {
+   "id": "837986-630741",
+   "dato": "2026-10-24",
+   "bane": "Ål",
+   "loeb": 3,
+   "hestId": 630741,
+   "hest": "Albatros",
+   "placering": "5",
+   "tid": "20,3",
+   "distance": 2140,
+   "praemie": 500
   },
   {
    "id": "837986-640436",
@@ -1300,18 +1300,6 @@
    "praemie": 41063
   },
   {
-   "id": "837654-630741",
-   "dato": "2026-10-07",
-   "bane": "Sk",
-   "loeb": 7,
-   "hestId": 630741,
-   "hest": "Albatros",
-   "placering": "4",
-   "tid": "19,2",
-   "distance": 2000,
-   "praemie": 750
-  },
-  {
    "id": "837654-658824",
    "dato": "2026-10-07",
    "bane": "Sk",
@@ -1334,6 +1322,18 @@
    "tid": "18,5",
    "distance": 2020,
    "praemie": 500
+  },
+  {
+   "id": "837654-630741",
+   "dato": "2026-10-07",
+   "bane": "Sk",
+   "loeb": 7,
+   "hestId": 630741,
+   "hest": "Albatros",
+   "placering": "4",
+   "tid": "19,2",
+   "distance": 2000,
+   "praemie": 750
   },
   {
    "id": "837605-656325",
@@ -1384,18 +1384,6 @@
    "praemie": 35000
   },
   {
-   "id": "837394-630741",
-   "dato": "2026-09-24",
-   "bane": "Ål",
-   "loeb": 6,
-   "hestId": 630741,
-   "hest": "Albatros",
-   "placering": "0",
-   "tid": "19,2",
-   "distance": 2140,
-   "praemie": 0
-  },
-  {
    "id": "837394-658824",
    "dato": "2026-09-24",
    "bane": "Ål",
@@ -1404,6 +1392,18 @@
    "hest": "Mauro Di Quattro (SE)",
    "placering": "0",
    "tid": "20,2",
+   "distance": 2140,
+   "praemie": 0
+  },
+  {
+   "id": "837394-630741",
+   "dato": "2026-09-24",
+   "bane": "Ål",
+   "loeb": 6,
+   "hestId": 630741,
+   "hest": "Albatros",
+   "placering": "0",
+   "tid": "19,2",
    "distance": 2140,
    "praemie": 0
   },
@@ -1516,18 +1516,6 @@
    "praemie": 25000
   },
   {
-   "id": "837336-657977",
-   "dato": "2026-09-18",
-   "bane": "Ål",
-   "loeb": 4,
-   "hestId": 657977,
-   "hest": "Red Madonna (SE)",
-   "placering": "5",
-   "tid": "17,4",
-   "distance": 2140,
-   "praemie": 3000
-  },
-  {
    "id": "837336-660773",
    "dato": "2026-09-18",
    "bane": "Ål",
@@ -1538,6 +1526,18 @@
    "tid": "g",
    "distance": 2140,
    "praemie": 0
+  },
+  {
+   "id": "837336-657977",
+   "dato": "2026-09-18",
+   "bane": "Ål",
+   "loeb": 4,
+   "hestId": 657977,
+   "hest": "Red Madonna (SE)",
+   "placering": "5",
+   "tid": "17,4",
+   "distance": 2140,
+   "praemie": 3000
   },
   {
    "id": "837339-656325",
@@ -1768,18 +1768,6 @@
    "praemie": 0
   },
   {
-   "id": "836559-630741",
-   "dato": "2026-08-10",
-   "bane": "Sk",
-   "loeb": 8,
-   "hestId": 630741,
-   "hest": "Albatros",
-   "placering": "0",
-   "tid": "20,8",
-   "distance": 2000,
-   "praemie": 0
-  },
-  {
    "id": "836559-658824",
    "dato": "2026-08-10",
    "bane": "Sk",
@@ -1790,6 +1778,18 @@
    "tid": "19,8",
    "distance": 2000,
    "praemie": 1500
+  },
+  {
+   "id": "836559-630741",
+   "dato": "2026-08-10",
+   "bane": "Sk",
+   "loeb": 8,
+   "hestId": 630741,
+   "hest": "Albatros",
+   "placering": "0",
+   "tid": "20,8",
+   "distance": 2000,
+   "praemie": 0
   },
   {
    "id": "836563-651960",
@@ -1816,18 +1816,6 @@
    "praemie": 10000
   },
   {
-   "id": "836460-630741",
-   "dato": "2026-08-03",
-   "bane": "Sk",
-   "loeb": 7,
-   "hestId": 630741,
-   "hest": "Albatros",
-   "placering": "0",
-   "tid": "19,5",
-   "distance": 2020,
-   "praemie": 0
-  },
-  {
    "id": "836460-658824",
    "dato": "2026-08-03",
    "bane": "Sk",
@@ -1836,6 +1824,18 @@
    "hest": "Mauro Di Quattro (SE)",
    "placering": "0",
    "tid": "19,6",
+   "distance": 2020,
+   "praemie": 0
+  },
+  {
+   "id": "836460-630741",
+   "dato": "2026-08-03",
+   "bane": "Sk",
+   "loeb": 7,
+   "hestId": 630741,
+   "hest": "Albatros",
+   "placering": "0",
+   "tid": "19,5",
    "distance": 2020,
    "praemie": 0
   },
@@ -2296,18 +2296,6 @@
    "praemie": 0
   },
   {
-   "id": "835463-640436",
-   "dato": "2026-06-13",
-   "bane": "År",
-   "loeb": 3,
-   "hestId": 640436,
-   "hest": "Elmar Shadow",
-   "placering": "2",
-   "tid": "18,2",
-   "distance": 1840,
-   "praemie": 2500
-  },
-  {
    "id": "835463-658824",
    "dato": "2026-06-13",
    "bane": "År",
@@ -2318,6 +2306,18 @@
    "tid": "20,6",
    "distance": 1820,
    "praemie": 300
+  },
+  {
+   "id": "835463-640436",
+   "dato": "2026-06-13",
+   "bane": "År",
+   "loeb": 3,
+   "hestId": 640436,
+   "hest": "Elmar Shadow",
+   "placering": "2",
+   "tid": "18,2",
+   "distance": 1840,
+   "praemie": 2500
   },
   {
    "id": "835428-660773",
@@ -2452,18 +2452,6 @@
    "praemie": 5000
   },
   {
-   "id": "835196-656699",
-   "dato": "2026-06-01",
-   "bane": "Sk",
-   "loeb": 1,
-   "hestId": 656699,
-   "hest": "Match'em (SE)",
-   "placering": "6",
-   "tid": "20,6",
-   "distance": 2040,
-   "praemie": 300
-  },
-  {
    "id": "835196-658824",
    "dato": "2026-06-01",
    "bane": "Sk",
@@ -2474,6 +2462,18 @@
    "tid": "19,5",
    "distance": 2020,
    "praemie": 2500
+  },
+  {
+   "id": "835196-656699",
+   "dato": "2026-06-01",
+   "bane": "Sk",
+   "loeb": 1,
+   "hestId": 656699,
+   "hest": "Match'em (SE)",
+   "placering": "6",
+   "tid": "20,6",
+   "distance": 2040,
+   "praemie": 300
   },
   {
    "id": "835199-651753",
@@ -2800,18 +2800,6 @@
    "praemie": 0
   },
   {
-   "id": "834488-654220",
-   "dato": "2026-05-01",
-   "bane": "Ål",
-   "loeb": 1,
-   "hestId": 654220,
-   "hest": "Logan",
-   "placering": "0",
-   "tid": "18,7ag",
-   "distance": 2140,
-   "praemie": 0
-  },
-  {
    "id": "834488-656580",
    "dato": "2026-05-01",
    "bane": "Ål",
@@ -2822,6 +2810,18 @@
    "tid": "17,0a",
    "distance": 2140,
    "praemie": 10000
+  },
+  {
+   "id": "834488-654220",
+   "dato": "2026-05-01",
+   "bane": "Ål",
+   "loeb": 1,
+   "hestId": 654220,
+   "hest": "Logan",
+   "placering": "0",
+   "tid": "18,7ag",
+   "distance": 2140,
+   "praemie": 0
   },
   {
    "id": "834352-649072",
@@ -3040,18 +3040,6 @@
    "praemie": 1500
   },
   {
-   "id": "834086-630741",
-   "dato": "2026-04-10",
-   "bane": "År",
-   "loeb": 8,
-   "hestId": 630741,
-   "hest": "Albatros",
-   "placering": "0",
-   "tid": "19,1",
-   "distance": 1840,
-   "praemie": 0
-  },
-  {
    "id": "834086-658824",
    "dato": "2026-04-10",
    "bane": "År",
@@ -3062,6 +3050,18 @@
    "tid": "19,4",
    "distance": 1800,
    "praemie": 2500
+  },
+  {
+   "id": "834086-630741",
+   "dato": "2026-04-10",
+   "bane": "År",
+   "loeb": 8,
+   "hestId": 630741,
+   "hest": "Albatros",
+   "placering": "0",
+   "tid": "19,1",
+   "distance": 1840,
+   "praemie": 0
   },
   {
    "id": "834082-651453",
@@ -3364,18 +3364,6 @@
    "praemie": 0
   },
   {
-   "id": "833591-651924",
-   "dato": "2026-03-13",
-   "bane": "Sk",
-   "loeb": 5,
-   "hestId": 651924,
-   "hest": "Kiki Sotto",
-   "placering": "0",
-   "tid": "17,7a",
-   "distance": 2060,
-   "praemie": 0
-  },
-  {
    "id": "833591-658038",
    "dato": "2026-03-13",
    "bane": "Sk",
@@ -3386,6 +3374,18 @@
    "tid": "17,1a",
    "distance": 2060,
    "praemie": 10000
+  },
+  {
+   "id": "833591-651924",
+   "dato": "2026-03-13",
+   "bane": "Sk",
+   "loeb": 5,
+   "hestId": 651924,
+   "hest": "Kiki Sotto",
+   "placering": "0",
+   "tid": "17,7a",
+   "distance": 2060,
+   "praemie": 0
   },
   {
    "id": "833588-656580",
@@ -3724,18 +3724,6 @@
    "praemie": 0
   },
   {
-   "id": "833162-630741",
-   "dato": "2026-01-23",
-   "bane": "Ål",
-   "loeb": 2,
-   "hestId": 630741,
-   "hest": "Albatros",
-   "placering": "5",
-   "tid": "18,6",
-   "distance": 2600,
-   "praemie": 900
-  },
-  {
    "id": "833162-658824",
    "dato": "2026-01-23",
    "bane": "Ål",
@@ -3746,6 +3734,18 @@
    "tid": "22,2g",
    "distance": 2600,
    "praemie": 0
+  },
+  {
+   "id": "833162-630741",
+   "dato": "2026-01-23",
+   "bane": "Ål",
+   "loeb": 2,
+   "hestId": 630741,
+   "hest": "Albatros",
+   "placering": "5",
+   "tid": "18,6",
+   "distance": 2600,
+   "praemie": 900
   },
   {
    "id": "833113-648830",
