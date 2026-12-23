@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-20T10:10:17.505Z",
+ "opdateret": "2026-12-23T11:29:40.239Z",
  "traener": {
   "foedt": 1993,
   "hjemmebane": "Spar Nord Arena Aalborg",
@@ -9,12 +9,12 @@
  "traenerStatistik": [
   {
    "aar": 2026,
-   "starter": 282,
+   "starter": 284,
    "sejre": 43,
-   "toer": 42,
+   "toer": 43,
    "treer": 38,
    "procent": 15,
-   "praemier": 1060815
+   "praemier": 1065815
   },
   {
    "aar": 2025,
@@ -418,9 +418,9 @@
    "far": "Creatine (US)",
    "mor": "Unique Sisa",
    "egetOpdraet": false,
-   "starter": 3,
-   "placeringer": "1-2-0",
-   "praemier": 20000,
+   "starter": 4,
+   "placeringer": "1-3-0",
+   "praemier": 25000,
    "rekord": "18,7m 16,6am"
   },
   {
@@ -572,13 +572,37 @@
    "far": "Bold Eagle (FR)",
    "mor": "Lobell Countess (DE)",
    "egetOpdraet": false,
-   "starter": 35,
+   "starter": 36,
    "placeringer": "10-6-4",
    "praemier": 857049,
-   "rekord": "14,8l 10,0ak *12,2am"
+   "rekord": "15,0m 14,8l 10,0ak *12,2am"
   }
  ],
  "resultater": [
+  {
+   "id": "838707-660298",
+   "dato": "2026-12-20",
+   "bane": "Ch",
+   "loeb": 3,
+   "hestId": 660298,
+   "hest": "Yin Yang (DE)",
+   "placering": "0",
+   "tid": "15,0",
+   "distance": 2020,
+   "praemie": 0
+  },
+  {
+   "id": "838702-656215",
+   "dato": "2026-12-20",
+   "bane": "Ch",
+   "loeb": 1,
+   "hestId": 656215,
+   "hest": "Mclaren Sotto",
+   "placering": "2",
+   "tid": "17,1a",
+   "distance": 2000,
+   "praemie": 5000
+  },
   {
    "id": "838717-658824",
    "dato": "2026-12-19",
@@ -4122,19 +4146,67 @@
  ],
  "kommende": [
   {
-   "dato": "2026-12-20",
-   "bane": "Ch",
-   "loeb": 1,
+   "dato": "2026-12-29",
+   "bane": "Ål",
+   "loeb": 3,
    "hestId": 656215,
    "hest": "Mclaren Sotto",
    "kusk": "Jeppe Juel"
   },
   {
-   "dato": "2026-12-20",
-   "bane": "Ch",
+   "dato": "2026-12-29",
+   "bane": "Ål",
+   "loeb": 5,
+   "hestId": 657977,
+   "hest": "Red Madonna (SE)",
+   "kusk": "Jeppe Juel"
+  },
+  {
+   "dato": "2026-12-29",
+   "bane": "Ål",
+   "loeb": 7,
+   "hestId": 658038,
+   "hest": "Edz (SE)",
+   "kusk": "Jeppe Juel"
+  },
+  {
+   "dato": "2026-12-29",
+   "bane": "Ål",
+   "loeb": 8,
+   "hestId": 660773,
+   "hest": "Paola Zandbergen (NL)",
+   "kusk": "Jeppe Juel"
+  },
+  {
+   "dato": "2026-12-30",
+   "bane": "År",
    "loeb": 3,
-   "hestId": 660298,
-   "hest": "Yin Yang (DE)",
+   "hestId": 651960,
+   "hest": "Kalle V",
+   "kusk": "Birger Jørgensen"
+  },
+  {
+   "dato": "2026-12-30",
+   "bane": "År",
+   "loeb": 4,
+   "hestId": 658832,
+   "hest": "Fairandsquare (SE)",
+   "kusk": "Birger Jørgensen"
+  },
+  {
+   "dato": "2026-12-30",
+   "bane": "År",
+   "loeb": 6,
+   "hestId": 651924,
+   "hest": "Kiki Sotto",
+   "kusk": "Nicklas Korfitsen"
+  },
+  {
+   "dato": "2026-12-30",
+   "bane": "År",
+   "loeb": 7,
+   "hestId": 656324,
+   "hest": "Make Me Dance",
    "kusk": "Jeppe Juel"
   }
  ]
