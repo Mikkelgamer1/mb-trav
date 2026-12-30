@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-29T12:34:24.231Z",
+ "opdateret": "2026-12-30T11:54:07.429Z",
  "traener": {
   "foedt": 1993,
   "hjemmebane": "Spar Nord Arena Aalborg",
@@ -9,12 +9,12 @@
  "traenerStatistik": [
   {
    "aar": 2026,
-   "starter": 284,
-   "sejre": 43,
-   "toer": 43,
+   "starter": 288,
+   "sejre": 44,
+   "toer": 44,
    "treer": 38,
    "procent": 15,
-   "praemier": 1065815
+   "praemier": 1085815
   },
   {
    "aar": 2025,
@@ -152,7 +152,7 @@
    "far": "Fabulous Wood (FR)",
    "mor": "Spirit Of The Day (US)",
    "egetOpdraet": false,
-   "starter": 30,
+   "starter": 31,
    "placeringer": "8-3-4",
    "praemier": 135643,
    "rekord": "15,1m 17,2l 16,7ak *14,1am 15,4al"
@@ -418,10 +418,10 @@
    "far": "Creatine (US)",
    "mor": "Unique Sisa",
    "egetOpdraet": false,
-   "starter": 4,
-   "placeringer": "1-3-0",
-   "praemier": 25000,
-   "rekord": "18,7m 16,6am"
+   "starter": 5,
+   "placeringer": "2-3-0",
+   "praemier": 35000,
+   "rekord": "18,7m *16,2am"
   },
   {
    "id": 656580,
@@ -530,7 +530,7 @@
    "far": "Yeovani Boko (NL)",
    "mor": "Zandbergen Zelf (NL)",
    "egetOpdraet": false,
-   "starter": 18,
+   "starter": 19,
    "placeringer": "2-5-3",
    "praemier": 60484,
    "rekord": "17,8m 13,7ak 14,8am"
@@ -558,10 +558,10 @@
    "far": "Orlando Vici (FR)",
    "mor": "Return Ticket (SE)",
    "egetOpdraet": false,
-   "starter": 17,
-   "placeringer": "3-4-5",
-   "praemier": 104318,
-   "rekord": "15,6m *14,3am"
+   "starter": 18,
+   "placeringer": "3-5-5",
+   "praemier": 114318,
+   "rekord": "15,2m *14,3am"
   },
   {
    "id": 660298,
@@ -579,6 +579,54 @@
   }
  ],
  "resultater": [
+  {
+   "id": "838840-660773",
+   "dato": "2026-12-29",
+   "bane": "Ål",
+   "loeb": 8,
+   "hestId": 660773,
+   "hest": "Paola Zandbergen (NL)",
+   "placering": "d",
+   "tid": "ga",
+   "distance": 1640,
+   "praemie": 0
+  },
+  {
+   "id": "838831-658038",
+   "dato": "2026-12-29",
+   "bane": "Ål",
+   "loeb": 7,
+   "hestId": 658038,
+   "hest": "Edz (SE)",
+   "placering": "d",
+   "tid": "g",
+   "distance": 3140,
+   "praemie": 0
+  },
+  {
+   "id": "838830-657977",
+   "dato": "2026-12-29",
+   "bane": "Ål",
+   "loeb": 5,
+   "hestId": 657977,
+   "hest": "Red Madonna (SE)",
+   "placering": "2",
+   "tid": "15,2",
+   "distance": 2160,
+   "praemie": 10000
+  },
+  {
+   "id": "838826-656215",
+   "dato": "2026-12-29",
+   "bane": "Ål",
+   "loeb": 3,
+   "hestId": 656215,
+   "hest": "Mclaren Sotto",
+   "placering": "1",
+   "tid": "16,2a",
+   "distance": 2140,
+   "praemie": 10000
+  },
   {
    "id": "838707-660298",
    "dato": "2026-12-20",
@@ -4145,38 +4193,6 @@
   }
  ],
  "kommende": [
-  {
-   "dato": "2026-12-29",
-   "bane": "Ål",
-   "loeb": 3,
-   "hestId": 656215,
-   "hest": "Mclaren Sotto",
-   "kusk": "Jeppe Juel"
-  },
-  {
-   "dato": "2026-12-29",
-   "bane": "Ål",
-   "loeb": 5,
-   "hestId": 657977,
-   "hest": "Red Madonna (SE)",
-   "kusk": "Jeppe Juel"
-  },
-  {
-   "dato": "2026-12-29",
-   "bane": "Ål",
-   "loeb": 7,
-   "hestId": 658038,
-   "hest": "Edz (SE)",
-   "kusk": "Jeppe Juel"
-  },
-  {
-   "dato": "2026-12-29",
-   "bane": "Ål",
-   "loeb": 8,
-   "hestId": 660773,
-   "hest": "Paola Zandbergen (NL)",
-   "kusk": "Jeppe Juel"
-  },
   {
    "dato": "2026-12-30",
    "bane": "År",
