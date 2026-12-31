@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-30T11:54:07.429Z",
+ "opdateret": "2026-12-31T12:21:20.797Z",
  "traener": {
   "foedt": 1993,
   "hjemmebane": "Spar Nord Arena Aalborg",
@@ -9,12 +9,12 @@
  "traenerStatistik": [
   {
    "aar": 2026,
-   "starter": 288,
-   "sejre": 44,
-   "toer": 44,
+   "starter": 292,
+   "sejre": 45,
+   "toer": 45,
    "treer": 38,
    "procent": 15,
-   "praemier": 1085815
+   "praemier": 1105815
   },
   {
    "aar": 2025,
@@ -180,10 +180,10 @@
    "far": "S J's Caviar (US)",
    "mor": "Bianca Am (SE)",
    "egetOpdraet": false,
-   "starter": 4,
-   "placeringer": "1-1-0",
-   "praemier": 17000,
-   "rekord": "19,9m *18,0am"
+   "starter": 5,
+   "placeringer": "2-1-0",
+   "praemier": 32000,
+   "rekord": "19,9m *16,3ak *18,0am"
   },
   {
    "id": 658747,
@@ -236,7 +236,7 @@
    "far": "Credit Winner (US)",
    "mor": "Search The Dream",
    "egetOpdraet": false,
-   "starter": 27,
+   "starter": 28,
    "placeringer": "4-4-2",
    "praemier": 82350,
    "rekord": "17,1m 16,9ak *15,3am"
@@ -264,7 +264,7 @@
    "far": "Executive Caviar (SE)",
    "mor": "Unique Sisa",
    "egetOpdraet": false,
-   "starter": 33,
+   "starter": 34,
    "placeringer": "5-5-6",
    "praemier": 142124,
    "rekord": "16,0k 15,8m 13,9ak 14,0am"
@@ -376,10 +376,10 @@
    "far": "Lavec Kronos (IT)",
    "mor": "Dancing Alone",
    "egetOpdraet": false,
-   "starter": 2,
-   "placeringer": "0-1-0",
-   "praemier": 7500,
-   "rekord": "20,4m 20,3am"
+   "starter": 3,
+   "placeringer": "0-2-0",
+   "praemier": 12500,
+   "rekord": "20,4m 18,9ak 20,3am"
   },
   {
    "id": 657054,
@@ -579,6 +579,54 @@
   }
  ],
  "resultater": [
+  {
+   "id": "838827-656324",
+   "dato": "2026-12-30",
+   "bane": "År",
+   "loeb": 7,
+   "hestId": 656324,
+   "hest": "Make Me Dance",
+   "placering": "2",
+   "tid": "18,9a",
+   "distance": 1800,
+   "praemie": 5000
+  },
+  {
+   "id": "838839-651924",
+   "dato": "2026-12-30",
+   "bane": "År",
+   "loeb": 6,
+   "hestId": 651924,
+   "hest": "Kiki Sotto",
+   "placering": "0",
+   "tid": "17,4a",
+   "distance": 1800,
+   "praemie": 0
+  },
+  {
+   "id": "838834-658832",
+   "dato": "2026-12-30",
+   "bane": "År",
+   "loeb": 4,
+   "hestId": 658832,
+   "hest": "Fairandsquare (SE)",
+   "placering": "1",
+   "tid": "16,3a",
+   "distance": 1800,
+   "praemie": 15000
+  },
+  {
+   "id": "838842-651960",
+   "dato": "2026-12-30",
+   "bane": "År",
+   "loeb": 3,
+   "hestId": 651960,
+   "hest": "Kalle V",
+   "placering": "0",
+   "tid": "opgg",
+   "distance": 1800,
+   "praemie": 0
+  },
   {
    "id": "838840-660773",
    "dato": "2026-12-29",
@@ -4193,38 +4241,6 @@
   }
  ],
  "kommende": [
-  {
-   "dato": "2026-12-30",
-   "bane": "År",
-   "loeb": 3,
-   "hestId": 651960,
-   "hest": "Kalle V",
-   "kusk": "Birger Jørgensen"
-  },
-  {
-   "dato": "2026-12-30",
-   "bane": "År",
-   "loeb": 4,
-   "hestId": 658832,
-   "hest": "Fairandsquare (SE)",
-   "kusk": "Birger Jørgensen"
-  },
-  {
-   "dato": "2026-12-30",
-   "bane": "År",
-   "loeb": 6,
-   "hestId": 651924,
-   "hest": "Kiki Sotto",
-   "kusk": "Nicklas Korfitsen"
-  },
-  {
-   "dato": "2026-12-30",
-   "bane": "År",
-   "loeb": 7,
-   "hestId": 656324,
-   "hest": "Make Me Dance",
-   "kusk": "Jeppe Juel"
-  },
   {
    "dato": "2027-01-04",
    "bane": "Sk",
