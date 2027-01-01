@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-31T12:21:20.797Z",
+ "opdateret": "2027-01-01T12:50:20.609Z",
  "traener": {
   "foedt": 1993,
   "hjemmebane": "Spar Nord Arena Aalborg",
@@ -7,6 +7,15 @@
   "farver": "Mørkeblå/grå/logo"
  },
  "traenerStatistik": [
+  {
+   "aar": 2027,
+   "starter": 0,
+   "sejre": 0,
+   "toer": 0,
+   "treer": 0,
+   "procent": 0,
+   "praemier": 0
+  },
   {
    "aar": 2026,
    "starter": 292,
@@ -42,18 +51,18 @@
    "treer": 13,
    "procent": 13,
    "praemier": 404040
-  },
-  {
-   "aar": 2022,
-   "starter": 85,
-   "sejre": 7,
-   "toer": 13,
-   "treer": 8,
-   "procent": 8,
-   "praemier": 231741
   }
  ],
  "kuskStatistik": [
+  {
+   "aar": 2027,
+   "starter": 0,
+   "sejre": 0,
+   "toer": 0,
+   "treer": 0,
+   "procent": 0,
+   "praemier": 0
+  },
   {
    "aar": 2026,
    "starter": 37,
@@ -89,22 +98,13 @@
    "treer": 7,
    "procent": 14,
    "praemier": 298900
-  },
-  {
-   "aar": 2022,
-   "starter": 48,
-   "sejre": 5,
-   "toer": 4,
-   "treer": 4,
-   "procent": 10,
-   "praemier": 147400
   }
  ],
  "heste": [
   {
    "id": 630741,
    "navn": "Albatros",
-   "alder": 14,
+   "alder": 15,
    "koen": "Vallak",
    "foedt": "2012-04-27",
    "far": "Andover Hall (US)",
@@ -118,7 +118,7 @@
   {
    "id": 660646,
    "navn": "Andros (SE)",
-   "alder": 2,
+   "alder": 3,
    "koen": "Vallak",
    "foedt": "2024-04-08",
    "far": "International Moni (US)",
@@ -132,7 +132,7 @@
   {
    "id": 660324,
    "navn": "Drill Sergeant (SE)",
-   "alder": 2,
+   "alder": 3,
    "koen": "Vallak",
    "foedt": "2024-03-28",
    "far": "Missle Hill (US)",
@@ -146,7 +146,7 @@
   {
    "id": 658038,
    "navn": "Edz (SE)",
-   "alder": 5,
+   "alder": 6,
    "koen": "Vallak",
    "foedt": "2021-03-30",
    "far": "Fabulous Wood (FR)",
@@ -160,7 +160,7 @@
   {
    "id": 640436,
    "navn": "Elmar Shadow",
-   "alder": 10,
+   "alder": 11,
    "koen": "Vallak",
    "foedt": "2016-06-22",
    "far": "The Liquidator (US)",
@@ -174,7 +174,7 @@
   {
    "id": 658832,
    "navn": "Fairandsquare (SE)",
-   "alder": 3,
+   "alder": 4,
    "koen": "Vallak",
    "foedt": "2023-06-04",
    "far": "S J's Caviar (US)",
@@ -188,7 +188,7 @@
   {
    "id": 658747,
    "navn": "Fortheloveofmoney (SE)",
-   "alder": 3,
+   "alder": 4,
    "koen": "Vallak",
    "foedt": "2023-04-11",
    "far": "Hayden Hanover (US)",
@@ -202,7 +202,7 @@
   {
    "id": 649072,
    "navn": "Inter",
-   "alder": 6,
+   "alder": 7,
    "koen": "Vallak",
    "foedt": "2020-03-30",
    "far": "Orlando Vici (FR)",
@@ -216,7 +216,7 @@
   {
    "id": 649735,
    "navn": "Justlikejessejames",
-   "alder": 6,
+   "alder": 7,
    "koen": "Vallak",
    "foedt": "2020-06-15",
    "far": "Cantab Hall (US)",
@@ -230,7 +230,7 @@
   {
    "id": 651960,
    "navn": "Kalle V",
-   "alder": 5,
+   "alder": 6,
    "koen": "Vallak",
    "foedt": "2021-06-02",
    "far": "Credit Winner (US)",
@@ -244,7 +244,7 @@
   {
    "id": 651453,
    "navn": "Karisma Gardenia",
-   "alder": 5,
+   "alder": 6,
    "koen": "Hoppe",
    "foedt": "2021-05-05",
    "far": "Dominion Beach (US)",
@@ -258,7 +258,7 @@
   {
    "id": 651924,
    "navn": "Kiki Sotto",
-   "alder": 5,
+   "alder": 6,
    "koen": "Hoppe",
    "foedt": "2021-05-11",
    "far": "Executive Caviar (SE)",
@@ -272,7 +272,7 @@
   {
    "id": 654027,
    "navn": "Leipzig",
-   "alder": 4,
+   "alder": 5,
    "koen": "Hoppe",
    "foedt": "2022-05-03",
    "far": "Maharajah (SE)",
@@ -286,7 +286,7 @@
   {
    "id": 654220,
    "navn": "Logan",
-   "alder": 4,
+   "alder": 5,
    "koen": "Vallak",
    "foedt": "2022-05-11",
    "far": "Tobin Kronos (IT)",
@@ -300,7 +300,7 @@
   {
    "id": 654682,
    "navn": "Lord Hans",
-   "alder": 4,
+   "alder": 5,
    "koen": "Vallak",
    "foedt": "2022-05-22",
    "far": "Bold Eagle (FR)",
@@ -314,7 +314,7 @@
   {
    "id": 660561,
    "navn": "Løvdala Trinity (SE)",
-   "alder": 5,
+   "alder": 6,
    "koen": "Hoppe",
    "foedt": "2021-04-04",
    "far": "Maharajah (SE)",
@@ -328,7 +328,7 @@
   {
    "id": 657068,
    "navn": "Made By D C",
-   "alder": 3,
+   "alder": 4,
    "koen": "Hingst",
    "foedt": "2023-06-25",
    "far": "Ønas Prince (SE)",
@@ -342,7 +342,7 @@
   {
    "id": 656369,
    "navn": "Maggi The Dream",
-   "alder": 3,
+   "alder": 4,
    "koen": "Hoppe",
    "foedt": "2023-04-21",
    "far": "From Above (SE)",
@@ -356,7 +356,7 @@
   {
    "id": 656325,
    "navn": "Mainz",
-   "alder": 3,
+   "alder": 4,
    "koen": "Vallak",
    "foedt": "2023-04-15",
    "far": "International Moni (US)",
@@ -370,7 +370,7 @@
   {
    "id": 656324,
    "navn": "Make Me Dance",
-   "alder": 3,
+   "alder": 4,
    "koen": "Hoppe",
    "foedt": "2023-05-14",
    "far": "Lavec Kronos (IT)",
@@ -384,7 +384,7 @@
   {
    "id": 657054,
    "navn": "Mathew Sotto",
-   "alder": 3,
+   "alder": 4,
    "koen": "Vallak",
    "foedt": "2023-05-05",
    "far": "Bold Eagle (FR)",
@@ -398,7 +398,7 @@
   {
    "id": 658824,
    "navn": "Mauro di Quattro (SE)",
-   "alder": 7,
+   "alder": 8,
    "koen": "Vallak",
    "foedt": "2019-06-09",
    "far": "Father Patrick (US)",
@@ -412,7 +412,7 @@
   {
    "id": 656215,
    "navn": "McLaren Sotto",
-   "alder": 3,
+   "alder": 4,
    "koen": "Hingst",
    "foedt": "2023-06-09",
    "far": "Creatine (US)",
@@ -426,7 +426,7 @@
   {
    "id": 656580,
    "navn": "Monroe K",
-   "alder": 3,
+   "alder": 4,
    "koen": "Hoppe",
    "foedt": "2023-03-16",
    "far": "Who's Who (SE)",
@@ -440,7 +440,7 @@
   {
    "id": 662115,
    "navn": "Muzan Kibutsuji (SE)",
-   "alder": 4,
+   "alder": 5,
    "koen": "Vallak",
    "foedt": "2022-04-18",
    "far": "Father Patrick (US)",
@@ -454,7 +454,7 @@
   {
    "id": 659106,
    "navn": "Nicksen",
-   "alder": 2,
+   "alder": 3,
    "koen": "Hingst",
    "foedt": "2024-05-31",
    "far": "Great Challenger (US)",
@@ -468,7 +468,7 @@
   {
    "id": 659144,
    "navn": "Not A Gentleman",
-   "alder": 2,
+   "alder": 3,
    "koen": "Vallak",
    "foedt": "2024-05-16",
    "far": "Offshore Dream (FR)",
@@ -482,7 +482,7 @@
   {
    "id": 660736,
    "navn": "Onetimeonly T T",
-   "alder": 1,
+   "alder": 2,
    "koen": "Hingst",
    "foedt": "2025-04-21",
    "far": "Tactical Landing (US)",
@@ -496,7 +496,7 @@
   {
    "id": 660031,
    "navn": "O O Seven",
-   "alder": 1,
+   "alder": 2,
    "koen": "Hingst",
    "foedt": "2025-04-08",
    "far": "Maharajah (SE)",
@@ -510,7 +510,7 @@
   {
    "id": 660406,
    "navn": "Osasuna",
-   "alder": 1,
+   "alder": 2,
    "koen": "Hoppe",
    "foedt": "2025-05-21",
    "far": "Googoo Gaagaa (US)",
@@ -524,7 +524,7 @@
   {
    "id": 660773,
    "navn": "Paola Zandbergen (NL)",
-   "alder": 4,
+   "alder": 5,
    "koen": "Hoppe",
    "foedt": "2022-03-29",
    "far": "Yeovani Boko (NL)",
@@ -538,7 +538,7 @@
   {
    "id": 660648,
    "navn": "Quattro River (SE)",
-   "alder": 2,
+   "alder": 3,
    "koen": "Vallak",
    "foedt": "2024-03-10",
    "far": "Django Riff (FR)",
@@ -552,7 +552,7 @@
   {
    "id": 657977,
    "navn": "Red Madonna (SE)",
-   "alder": 4,
+   "alder": 5,
    "koen": "Hoppe",
    "foedt": "2022-05-19",
    "far": "Orlando Vici (FR)",
@@ -566,7 +566,7 @@
   {
    "id": 660298,
    "navn": "Yin Yang (DE)",
-   "alder": 6,
+   "alder": 7,
    "koen": "Vallak",
    "foedt": "2020-02-22",
    "far": "Bold Eagle (FR)",
